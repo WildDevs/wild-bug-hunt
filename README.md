@@ -68,6 +68,21 @@ Java and C# expose the same commands through their local runners:
 A fresh checkout is expected to be red. Every challenge starts failing on
 `main`; that is the exercise, not a broken installation.
 
+## The same verbs everywhere
+
+Every track exposes the same commands. Only the prefix changes:
+
+| Track | Command prefix |
+| --- | --- |
+| JavaScript | `npm run <verb>` |
+| Python | `python scripts/bug_hunt.py <verb>` |
+| Java | `./scripts/bug-hunt.sh <verb>` |
+| C# | `./scripts/bug-hunt.sh <verb>` |
+
+The verbs are `list`, `check <slug>`, `hint <slug>`, `test`, `validate`,
+`solution <slug>`, `result` and `share`. On Windows, Java and C# use
+`scripts\bug-hunt.cmd`.
+
 ## What you get
 
 - Nine challenges per track, three at each level.
