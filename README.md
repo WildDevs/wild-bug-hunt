@@ -30,10 +30,10 @@ in the [Discord](https://discord.wild-devs.net).
 
 | Track | Repository | Runtime | Run one challenge |
 | --- | --- | --- | --- |
-| JavaScript | [wild-bug-hunt-js](https://git.wild-devs.net/WildDevs/wild-bug-hunt-js) | Node.js 24 | `npm run check -- <slug>` |
-| Python | [wild-bug-hunt-python](https://git.wild-devs.net/WildDevs/wild-bug-hunt-python) | Python 3.13 | `python scripts/bug_hunt.py check <slug>` |
-| Java | [wild-bug-hunt-java](https://git.wild-devs.net/WildDevs/wild-bug-hunt-java) | JDK 21 | `./scripts/bug-hunt.sh check <slug>` |
-| C# | [wild-bug-hunt-csharp](https://git.wild-devs.net/WildDevs/wild-bug-hunt-csharp) | .NET 8 | `./scripts/bug-hunt.sh check <slug>` |
+| JavaScript | [wild-bug-hunt-js](https://github.com/WildDevs/wild-bug-hunt-js) | Node.js 24 | `npm run check -- <slug>` |
+| Python | [wild-bug-hunt-python](https://github.com/WildDevs/wild-bug-hunt-python) | Python 3.13 | `python scripts/bug_hunt.py check <slug>` |
+| Java | [wild-bug-hunt-java](https://github.com/WildDevs/wild-bug-hunt-java) | JDK 21 | `./scripts/bug-hunt.sh check <slug>` |
+| C# | [wild-bug-hunt-csharp](https://github.com/WildDevs/wild-bug-hunt-csharp) | .NET 8 | `./scripts/bug-hunt.sh check <slug>` |
 
 On Windows, Java and C# use `scripts\bug-hunt.cmd check <slug>`. The runners
 are native programs, not a Bash-only wrapper.
@@ -43,7 +43,7 @@ are native programs, not a Bash-only wrapper.
 Pick a track, clone it and run the first challenge:
 
 ```bash
-git clone https://git.wild-devs.net/WildDevs/wild-bug-hunt-js.git
+git clone https://github.com/WildDevs/wild-bug-hunt-js.git
 cd wild-bug-hunt-js
 npm run list
 npm run check -- 01-pagination-off-by-one
@@ -52,7 +52,7 @@ npm run check -- 01-pagination-off-by-one
 Python:
 
 ```bash
-git clone https://git.wild-devs.net/WildDevs/wild-bug-hunt-python.git
+git clone https://github.com/WildDevs/wild-bug-hunt-python.git
 cd wild-bug-hunt-python
 python scripts/bug_hunt.py list
 python scripts/bug_hunt.py check 01-pagination-off-by-one
