@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "product": "Wild Bug Hunt",
+  "levels": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "tracks": [
+    {
+      "language": "JavaScript",
+      "repository": "wild-bug-hunt-js",
+      "runtime": "Node.js 24"
+    },
+    {
+      "language": "Python",
+      "repository": "wild-bug-hunt-python",
+      "runtime": "Python 3.13"
+    },
+    {
+      "language": "Java",
+      "repository": "wild-bug-hunt-java",
+      "runtime": "JDK 21"
+    },
+    {
+      "language": "C#",
+      "repository": "wild-bug-hunt-csharp",
+      "runtime": ".NET 8"
+    }
+  ],
+  "challenges": [
+    {
+      "id": "01-pagination-off-by-one",
+      "title": "The last page is short",
+      "level": "easy",
+      "time": "10-20 min",
+      "concepts": [
+        "arrays",
+        "boundaries",
+        "tests"
+      ],
+      "bugClass": "logic"
+    },
+    {
+      "id": "02-cache-race",
+      "title": "Two requests, one load",
+      "level": "medium",
+      "time": "30-60 min",
+      "concepts": [
+        "promises",
+        "async",
+        "cache",
+        "concurrency"
+      ],
+      "bugClass": "async"
+    },
+    {
+      "id": "03-lost-update",
+      "title": "The counter loses updates",
+      "level": "hard",
+      "time": "60-120 min",
+      "concepts": [
+        "concurrency",
+        "atomicity",
+        "state",
+        "promises"
+      ],
+      "bugClass": "concurrency"
+    },
+    {
+      "id": "04-wrong-status-code",
+      "title": "The API blames the server",
+      "level": "easy",
+      "time": "10-20 min",
+      "concepts": [
+        "http",
+        "errors",
+        "status codes"
+      ],
+      "bugClass": "http"
+    },
+    {
+      "id": "05-duplicate-slug",
+      "title": "Two titles, one URL",
+      "level": "easy",
+      "time": "10-20 min",
+      "concepts": [
+        "strings",
+        "normalization",
+        "validation"
+      ],
+      "bugClass": "logic"
+    },
+    {
+      "id": "06-retry-duplicate",
+      "title": "The retry charged twice",
+      "level": "medium",
+      "time": "30-60 min",
+      "concepts": [
+        "retry",
+        "idempotency",
+        "state",
+        "payments"
+      ],
+      "bugClass": "async"
+    },
+    {
+      "id": "07-timezone-boundary",
+      "title": "The report is one day late",
+      "level": "medium",
+      "time": "30-60 min",
+      "concepts": [
+        "dates",
+        "time zones",
+        "boundaries",
+        "reporting"
+      ],
+      "bugClass": "data"
+    },
+    {
+      "id": "08-partial-transaction",
+      "title": "The failed transfer kept the debit",
+      "level": "hard",
+      "time": "60-120 min",
+      "concepts": [
+        "transactions",
+        "rollback",
+        "state",
+        "error paths"
+      ],
+      "bugClass": "state"
+    },
+    {
+      "id": "09-auth-after-write",
+      "title": "The forbidden edit still landed",
+      "level": "hard",
+      "time": "60-120 min",
+      "concepts": [
+        "authorization",
+        "side effects",
+        "ordering",
+        "state"
+      ],
+      "bugClass": "security"
+    }
+  ]
+}
